@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html"><span><i class="fa-solid fa-bed"></i></span> Stay<span>Ease</span></a>
+        </div>
+       <div>    
+            <ul class="nav-links">
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+                <li>
+                    <a href="#about">About</a>
+                </li>
+                <li>
+                    <a href="#room">Room</a>
+                </li>
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
+            </ul>    
+       </div>
+       <a href="index.html" class="nav-btn"><i class="fa-solid fa-house"></i> Home</a>
+    </nav>
+
+    <section class="hero-section2" id="home">
+        <div class="hero-content2">
+            <h1>Book Your Stay</h1>
+            <h3>Experience comfort, luxury and unforgattable memories.</h3>
+           
+        </div>
+        
+    </section>
+
+    <main class="booking-layout">
+
+    
+        <div class="booking-left">
+
+            <section class="guest-details">
+                <h2>
+                    <i class="fa-solid fa-users"></i>
+                    Guest Details
+                </h2>
+
+                <div class="guest-form">
+
+                    <div class="form-group">
+                        <label for="fullname"><i class="fa-solid fa-user"></i> Full Name</label>
+                        <input type="text" id="fullname" placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="checkin"><i class="fa-solid fa-calendar-days"></i> Check-in Date</label>
+                        <input type="date" id="checkin">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="checkout"><i class="fa-solid fa-calendar-days"></i> Check-out Date</label>
+                        <input type="date" id="checkout">
+                    </div>
+
+                </div>
+            </section>
+                        <!-- Select Room Section -->
+            <section class="select-room" id="room">
+
+                <h2>
+                    <i class="fa-solid fa-bed"></i>
+                    Select Your Room
+                </h2>
+
+                <p class="room-subtitle">
+                    Choose the perfect room for your comfortable stay.
+                </p>
+
+                <div class="room-options">
+
+                    <!-- Room 1 -->
+                    <div class="booking-room-card">
+                        <img src="https://mandalanorling.com/images/package/galleryimages/662rU-deluxeroom.jpg" alt="Deluxe Room">
+
+                        <div class="booking-room-info">
+                            <h3>Deluxe Room</h3>
+                            <p>2 Guests • 1 King Bed</p>
+                            <h4>₹4,999 <span>/ night</span></h4>
+                            <label>
+                                <input type="radio" name="room" value="deluxe">
+                                Select Room
+                            </label>
+                        </div>
+                    </div>
+
+                   <!-- Room 2 -->
+                    <div class="booking-room-card">
+                        <img src="https://www.parkregisgoa.in/wp-content/uploads/2020/12/room-premium-room-1-2520x1400.jpg" alt="Premium Room">
+
+                        <div class="booking-room-info">
+                            <h3>Premium Room</h3>
+                            <p>2 Guests • 1 Queen Bed</p>
+                            <h4>₹6,499 <span>/ night</span></h4>
+                            <label>
+                                <input type="radio" name="room" value="premium">
+                                Select Room
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Room 3 -->
+                    <div class="booking-room-card">
+                        <img src="https://bynder.onthebeach.co.uk/cdn-cgi/image/width=1400,quality=80,fit=cover,format=auto/m/1bd7585af58c83f3/original/Deos-Luxury-Suites-Adults-Only.jpg" alt="Luxury Suite">
+
+                        <div class="booking-room-info">
+                            <h3>Luxury Suite</h3>
+                            <p>3 Guests • 1 King Bed</p>
+                            <h4>₹9,999 <span>/ night</span></h4>
+                            <label>
+                                <input type="radio" name="room" value="luxury">
+                                Select Room
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Room 4 -->
+                    <div class="booking-room-card">
+                        <img src="https://cache.marriott.com/content/dam/marriott-renditions/ROMXR/romxr-royalsuite-6325-hor-wide.jpg" alt="Royal Suite">
+
+                        <div class="booking-room-info">
+                            <h3>Royal Suite</h3>
+                            <p>4 Guests • 2 King Beds</p>
+                            <h4>₹14,999 <span>/ night</span></h4>
+                            <label>
+                                <input type="radio" name="room" value="royal">
+                                Select Room
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Room 5 -->
+                    <div class="booking-room-card">
+                        <img src="https://img.freepik.com/premium-photo/room-with-view-ocean-view-ocean_865967-255813.jpg" alt="Ocean View Room">
+                        <div class="booking-room-info">
+                            <h3>Ocean View Room</h3>
+                            <p>2 Guests • 1 King Bed</p>
+                            <h3 class="price">₹7,499 / night</h3>
+                            <label><input type="radio" name="room" value="ocean"> Select Room</label>
+                        </div>
+                    </div>
+
+                    <!-- Room 6 -->
+                    <div class="booking-room-card">
+                        <img src="https://bridge.broker/wp-content/uploads/garden-suites-toronto.jpg" alt="Garden Suite">
+                        <div class="booking-room-info">
+                            <h3>Garden Suite</h3>
+                            <p>2 Guests • 1 Queen Bed</p>
+                            <h3 class="price">₹8,499 / night</h3>
+                            <label><input type="radio" name="room" value="garden"> Select Room</label>
+                        </div>
+                    </div>
+
+                    <!-- Room 7 -->
+                    <div class="booking-room-card">
+                        <img src="https://www.hotelborobudur.com/wp-content/uploads/2021/01/Executive-Room-Bedroom.jpg" alt="Executive Room">
+                        <div class="booking-room-info">
+                            <h3>Executive Room</h3>
+                            <p>2 Guests • 1 King Bed</p>
+                            <h3 class="price">₹6,999 / night</h3>
+                            <label><input type="radio" name="room" value="executive"> Select Room</label>
+                        </div>
+                    </div>
+
+                    <!-- Room 8 -->
+                    <div class="booking-room-card">
+                        <img src="https://geneva.intercontinental.com/wp-content/uploads/sites/7/2025/07/intercontinental-geneve-family-suite-literie-enfants-lecture-jeux.jpg" alt="Family Suite">
+                        <div class="booking-room-info">
+                            <h3>Family Suite</h3>
+                            <p>4 Guests • 2 Queen Beds</p>
+                            <h3 class="price">₹11,499 / night</h3>
+                            <label><input type="radio" name="room" value="family"> Select Room</label>
+                        </div>
+                    </div>
+
+                    <!-- Room 9 -->
+                    <div class="booking-room-card">
+                        <img src="https://www.theparisvillas.com/wp-content/uploads/2026/05/9-rodney-bay-honeymoon-suite-ideas-featured.webp" alt="Honeymoon Suite">
+                        <div class="booking-room-info">
+                            <h3>Honeymoon Suite</h3>
+                            <p>2 Guests • 1 King Bed</p>
+                            <h3 class="price">₹12,499 / night</h3>
+                            <label><input type="radio" name="room" value="honeymoon"> Select Room</label>
+                        </div>
+                    </div>
+
+                    <!-- Room 10 -->
+                    <div class="booking-room-card">
+                        <img src="https://thumbs.dreamstime.com/b/stunning-interior-exterior-design-luxury-pool-villa-sunbeds-towels-beautiful-garden-landscape-perfect-relaxation-376619959.jpg" alt="Pool Villa">
+                        <div class="booking-room-info">
+                            <h3>Pool Villa</h3>
+                            <p>3 Guests • 1 King Bed</p>
+                            <h3 class="price">₹17,499 / night</h3>
+                            <label><input type="radio" name="room" value="pool"> Select Room</label>
+                        </div>
+                    </div>
+
+                    <!-- Room 11 -->
+                    <div class="booking-room-card">
+                        <img src="https://storage.kempinski.com/cdn-cgi/image/w=1920,f=auto,g=auto,fit=scale-down/ki-cms-prod/images/8/4/7/4/194748-1-eng-GB/153473df0613-73669711_4K.jpg" alt="Mountain View Room">
+                        <div class="booking-room-info">
+                            <h3>Mountain View Room</h3>
+                            <p>2 Guests • 1 Queen Bed</p>
+                            <h3 class="price">₹7,999 / night</h3>
+                            <label><input type="radio" name="room" value="mountain"> Select Room</label>
+                        </div>
+                    </div>
+
+                    <!-- Room 12 -->
+                    <div class="booking-room-card">
+                        <img src="https://storage.kempinski.com/cdn-cgi/image/w=1920,f=auto,g=auto,fit=scale-down/ki-cms-prod/images/8/8/3/1/2311388-1-eng-GB/113a7615fcd8-77213305_4K.jpg" alt="Presidential Suite">
+                        <div class="booking-room-info">
+                            <h3>Presidential Suite</h3>
+                            <p>4 Guests • 2 King Beds</p>
+                            <h3 class="price">₹24,999 / night</h3>
+                            <label><input type="radio" name="room" value="presidential"> Select Room</label>
+                        </div>
+                    </div>                    
+
+                </div>
+
+            </section>            
+
+        
+
+        </div>
+
+    
+        <aside class="booking-summary">
+            <h2><i class="fa-regular fa-file-lines"></i> Booking Summary</h2>
+            
+            <div class="summary-room">
+
+                <img src="https://mandalanorling.com/images/package/galleryimages/662rU-deluxeroom.jpg" alt="Deluxe Room">
+
+                <div class="summary-room-info">
+                    <h3>Deluxe Room</h3>
+                    <p>2 Guests • 1 King Bed</p>
+                    <h3 class="price">₹4,999 <span>/ night</span></h3>
+                </div>
+
+            </div> 
+            
+                    
+
+            <hr>
+
+            <p><i class="fa-solid fa-calendar-days"></i> Check-in: Dec 20, 2026</p><br>
+            <p><i class="fa-solid fa-calendar-days"></i> Check-out: Dec 22, 2026</p><br>
+            <p><i class="fa-solid fa-hourglass-start"></i> Duration: 2 Nights</p>
+
+            <hr>
+
+            <h2>Total Price: ₹9,998</h2>
+
+            <button class="confirm-btn">
+               <i class="fa-solid fa-calendar-days"></i> Confirm Booking
+            </button>
+
+            <p class="secure-text">Your information is secure</p>    
+        </aside>
+
+    </main>
+
+    
+    <section class="about-section" id="about">
+        <div class="about-content">
+            <h1>WHY CHOOSE US?</h1>
+            <h2>Your Perfect Choice of Comfort</h2>
+            <p>We go beyond expections to make every stay comfortable, memorable and truly special.</p>
+        </div>
+        <div class="about-grid">
+            
+            <div class="choose-card">
+                
+                <h3><i class="fa-solid fa-gem"></i> Luxury Comfort</h3>
+                <p>Premium amenities for a relaxing and unforgettable stay.</p>
+            </div>
+
+        
+            <div class="choose-card">
+                
+                <h3><i class="fa-solid fa-headset"></i> 24/7 Support</h3>
+                <p>Our friendly team is always here to help you.</p>
+            </div>
+
+            
+            <div class="choose-card">
+                
+                <h3><i class="fa-solid fa-location-dot"></i> Prime Locations</h3>
+                <p>Stay at the heart of the city and explore nearby attractions.</p>
+            </div>
+
+        
+            <div class="choose-card">
+                
+                <h3><i class="fa-solid fa-shield-halved"></i> Secure Booking</h3>
+                <p>Your personal information and booking details stay protected.</p>
+            </div>    
+        </div>
+    </section>
+
+    <section class="more-section">
+        <div class="more">
+            <h2>Ready for an unforgatable Stay?</h2>
+            <p>Book now and enjoy exclusive deals!</p>
+            <a href="booking.html" class="book-btn">Book Your Stay</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+        
+            <div class="footer-box">
+                <h3>StayEase</h3>
+                <p>Stay Better. 
+                    Travel Better.<br> 
+                    Experience luxury, 
+                    comfort and <br>unforgettable
+                     moments with us.</p>
+            </div>
+
+       
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+            
+                <a href="booking.html">Home</a>
+                <a href="#room">Rooms</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                
+            </div>
+
+        
+            <div class="footer-box" id="contact">
+                <h3>Contact Us</h3>
+                <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fa-solid fa-envelope"></i> hello@stayease.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> Kolkata, India</p>
+            </div>
+
+        
+            <div class="footer-box">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/bibek-das-1b0a4b1b3/"><i class="fa-brands fa-square-linkedin"></i></a>
+                    <a href="https://www.instagram.com/bibekdas.18/"><i class="fa-brands fa-square-instagram"></i></a>
+                    <a href="https://wa.me/916291461093" target="_blank"><i class="fa-brands fa-square-whatsapp"></i></a>
+                </div>        
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 StayEase. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+   
+</body>
+</html>
