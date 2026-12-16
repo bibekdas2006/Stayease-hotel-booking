@@ -159,6 +159,7 @@ body {
     background-color: #d4af37;
     color: #0b1d33;
     border: none;
+    text-decoration: none;
     padding: 14px 25px;
     border-radius: 15px;
     font-weight: bold;
@@ -200,32 +201,6 @@ body {
     padding: 20px;
 }
 
-/* .room-card {
-    background-color: rgb(230, 244, 244);
-    height: 400px;
-    padding: 25px;
-    border-radius: 20px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
-    text-align: center;
-    transition: 0.3 ease;
-}
-
-.room-card a {
-    background-color: #d4af37;
-    color: #0b1d33;
-    text-decoration: none;
-    margin-top: 5px;
-    border: none;
-    padding: 10px 25px;
-    border-radius: 15px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.room-card:hover {
-    transition: cubic-bezier(0.075, 0.82, 0.165, 1);
-} */
 
 .room-card {
     flex: 0 0 30%;
